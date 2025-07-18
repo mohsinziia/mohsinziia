@@ -1,5 +1,5 @@
 # 💫 About Me:
-I have been programming since I was 14 years old and in the four years of my journey I have explored various fields such as game development, application development and data structures and algorithms. Currently I am pursuing web development using Next Js / React Js for frontend and Node Js / Bun for backend and various other libraries.
+I have been programming since I was 14 years old and in the five years of my journey I have explored various fields such as game development, application development and data structures and algorithms. Currently I am pursuing web development using Next Js / React Js for frontend and Node Js / Bun for backend and various other libraries.
 
 
 ## 🌐 Socials:
