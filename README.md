@@ -1,7 +1,7 @@
 
 
 # 🖐 Hi, I am Mohsin:
-I have been programming since I was 14 years old and in the five years of my journey I have explored various fields such as game development, application development and data structures and algorithms. Currently I am pursuing web development using Next Js / React Js for frontend and Node Js / Bun for backend and various other libraries.
+I have been programming for a while now and in this journey I have explored various fields such as game development, application development and data structures and algorithms. Currently I am pursuing web development using Next Js / React Js for frontend and Node Js / Bun for backend and various other libraries.
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/mohsinziia) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/mohsin-zia-860926283) 
