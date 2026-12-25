@@ -29,7 +29,3 @@ I have been programming for a while now and in this journey I have explored vari
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/mohsinziia) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/mohsin-zia-860926283) 
-
----
-[![](https://visitcount.itsvg.in/api?id=mohsinziia&icon=5&color=0)](https://visitcount.itsvg.in)
-
